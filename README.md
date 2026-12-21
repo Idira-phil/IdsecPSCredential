@@ -10,7 +10,7 @@ Designed to be dot-sourced and wrapped by other PowerShell scripts (e.g., `New-P
 
 ## Documentation
 
-- **CyberArk `idsec` CLI Documentation:** [Official `idsec` CLI Docs](<IDSEC_CLI_DOCS_URL>)
+- **CyberArk `idsec` CLI Documentation:** [Official `idsec` CLI Docs](https://cyberark.github.io/idsec-cli-golang/)
 - Run `idsec --help` or `idsec <command> --help` locally to verify flags and subcommands for your installed CLI version.
 
 ---
